@@ -1,27 +1,27 @@
 class BgpLinkManager < Formula
   desc "TUI-based BGP configuration and state manager for multi-vendor routers"
   homepage "https://github.com/rammses/bgp-display"
-  version "0.4.0"
+  version "0.5.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/rammses/bgp-display/releases/download/v0.4.0/bgp-link-manager-aarch64-apple-darwin.tar.gz"
-      sha256 "9fa243535602093d1c4f5299f6ecede7540202a3b9c3e7068e093844ce0d0177"
+      url "https://github.com/rammses/bgp-display/releases/download/v0.5.0/bgp-link-manager-aarch64-apple-darwin.tar.gz"
+      sha256 "e45add77c6f8cf77de5d0a5bccdd59b32bd3078d8355fc1d70853bc296999ff6"
     end
     on_intel do
-      url "https://github.com/rammses/bgp-display/releases/download/v0.4.0/bgp-link-manager-x86_64-apple-darwin.tar.gz"
-      sha256 "f8ff56fdf35361274856963c70d2d9de4f54912a1c8ccf3956ef0b6dcf2d12cc"
+      url "https://github.com/rammses/bgp-display/releases/download/v0.5.0/bgp-link-manager-x86_64-apple-darwin.tar.gz"
+      sha256 "1a329599ff124bcd77a19b645dcb3c39200ff930d6c8b74cfcdec35f7bb1e711"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/rammses/bgp-display/releases/download/v0.4.0/bgp-link-manager-aarch64-linux-gnu.tar.gz"
-      sha256 "40e4f5b2752ab84399c0b4089b18e810bf80cac12f40b5ed13382ab7fedabe20"
+      url "https://github.com/rammses/bgp-display/releases/download/v0.5.0/bgp-link-manager-aarch64-linux-gnu.tar.gz"
+      sha256 "e2adf725dc3275a5034288771a5936652e6022a06ffce2ba48a2c7455800d14e"
     end
     on_intel do
-      url "https://github.com/rammses/bgp-display/releases/download/v0.4.0/bgp-link-manager-x86_64-linux-gnu.tar.gz"
-      sha256 "9125b4f7feea23efd24f4cc9321c8eeb2157eca1b36e1be72432325752096398"
+      url "https://github.com/rammses/bgp-display/releases/download/v0.5.0/bgp-link-manager-x86_64-linux-gnu.tar.gz"
+      sha256 "1c004bfeaef4ab46c27cf2b0ba564482ea169c996ca9b23a962ede59842b5ed5"
     end
   end
 
