@@ -32,7 +32,8 @@ class Ipnedir < Formula
   test do
     assert_equal "ipnedir #{version}\n", shell_output("#{bin}/ipnedir --version")
     report = shell_output("#{bin}/ipnedir --offline")
-    assert_equal ["pub  4  -  -  -  -  -  -  -  -  -  -", "pub  6  -  -  -  -  -  -  -  -  -  -"], report.lines.last(2).map(&:strip)
+    expected = ["pub  4  -  -  -  -  -  -  -  -  -  -", "pub  6  -  -  -  -  -  -  -  -  -  -"]
+    assert_equal expected, report.lines.last(2).map(&:strip)
     assert_match "RX", report
     assert_match "TX", report
   end
