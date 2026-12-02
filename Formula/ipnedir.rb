@@ -1,27 +1,27 @@
 class Ipnedir < Formula
-  desc "One-shot native network-interface and traffic report"
+  desc "Network interface reports and live traffic dashboard"
   homepage "https://github.com/rammses/ipnedir"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/rammses/ipnedir/releases/download/v0.1.0/ipnedir-aarch64-apple-darwin.tar.gz"
-      sha256 "f64231c46c33109cc36278453423c2d446c511e1b5e6450e2593c2d4304c22c9"
+      url "https://github.com/rammses/ipnedir/releases/download/v0.2.2/ipnedir-aarch64-apple-darwin.tar.gz"
+      sha256 "fd8ea7f7628bb1297be59d7250b309ca1097511d8abef6846485ac5f8cf7cd20"
     end
     on_intel do
-      url "https://github.com/rammses/ipnedir/releases/download/v0.1.0/ipnedir-x86_64-apple-darwin.tar.gz"
-      sha256 "1d9a2e19e6a7e73816e236a560816007582cfb85d2e590b605d01b949ba76c67"
+      url "https://github.com/rammses/ipnedir/releases/download/v0.2.2/ipnedir-x86_64-apple-darwin.tar.gz"
+      sha256 "9ae821d2f71cdb931eba423e49c003da556c522caf42838faa13db90eda2c4d2"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/rammses/ipnedir/releases/download/v0.1.0/ipnedir-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "0798fd5f5b2c1cddfff04ebffb4cd6c23e779b99b2bf25d760302b8296c7a02e"
+      url "https://github.com/rammses/ipnedir/releases/download/v0.2.2/ipnedir-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "079b9c7c49621a95c39ba766ac2c74c7944c74a45aeda8923a9322e0a3676c0e"
     end
     on_intel do
-      url "https://github.com/rammses/ipnedir/releases/download/v0.1.0/ipnedir-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "3e3fa058118c5610b17888eee51a8518e7d32f6fcebe1f35131015f963d6153a"
+      url "https://github.com/rammses/ipnedir/releases/download/v0.2.2/ipnedir-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "4d4f312695971aea9414a858782a90b9742c54d829ca68b9c728ce71b4b492d4"
     end
   end
 
@@ -32,7 +32,7 @@ class Ipnedir < Formula
   test do
     assert_equal "ipnedir #{version}\n", shell_output("#{bin}/ipnedir --version")
     report = shell_output("#{bin}/ipnedir --offline")
-    assert_equal 2, report.scan("disabled (--offline)").length
+    assert_equal ["pub  4  -  -  -  -  -  -  -  -  -  -", "pub  6  -  -  -  -  -  -  -  -  -  -"], report.lines.last(2).map(&:strip)
     assert_match "RX", report
     assert_match "TX", report
   end
