@@ -5,23 +5,23 @@ class Ipnedir < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/rammses/ipnedir/releases/download/v0.2.2/ipnedir-aarch64-apple-darwin.tar.gz"
-      sha256 "fd8ea7f7628bb1297be59d7250b309ca1097511d8abef6846485ac5f8cf7cd20"
+      url "https://github.com/rammses/ipnedir/releases/download/v0.2.4/ipnedir-aarch64-apple-darwin.tar.gz"
+      sha256 "ec391e8ddc0f5905982f6ba23a4b181d782bb9f090c9bc3437c124e452b51559"
     end
     on_intel do
-      url "https://github.com/rammses/ipnedir/releases/download/v0.2.2/ipnedir-x86_64-apple-darwin.tar.gz"
-      sha256 "9ae821d2f71cdb931eba423e49c003da556c522caf42838faa13db90eda2c4d2"
+      url "https://github.com/rammses/ipnedir/releases/download/v0.2.4/ipnedir-x86_64-apple-darwin.tar.gz"
+      sha256 "1e001111a44db7cc0a14d8a16e7fd206b78db61b027ab959642cd89263e1a3a6"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/rammses/ipnedir/releases/download/v0.2.2/ipnedir-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "079b9c7c49621a95c39ba766ac2c74c7944c74a45aeda8923a9322e0a3676c0e"
+      url "https://github.com/rammses/ipnedir/releases/download/v0.2.4/ipnedir-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "29964561ad8879d41c466b3dd1a25f340f6a9acb5d1988121ebe7bb890920a58"
     end
     on_intel do
-      url "https://github.com/rammses/ipnedir/releases/download/v0.2.2/ipnedir-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "4d4f312695971aea9414a858782a90b9742c54d829ca68b9c728ce71b4b492d4"
+      url "https://github.com/rammses/ipnedir/releases/download/v0.2.4/ipnedir-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "fbfaf65864ae9671574ce1a39901bc3f4c97acca571551188438a9715295b8b5"
     end
   end
 
